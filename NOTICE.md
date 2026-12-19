@@ -3,7 +3,7 @@
 本仓库是 **鲸鲸 / Whale Girl** 的外挂补丁，不是独立软件。
 
 - 基础软件：**鲸鲸 / Whale Girl**，作者 **Banan1ce_up**（GitHub [@Banan1cee](https://github.com/Banan1cee)），
-  仓库 <https://github.com/Banan1cee/whale_girl>，许可 **AGPL-3.0-only**。
+  仓库 <https://github.com/whalegirl12/whale_girl>，许可 **AGPL-3.0-only**。
 - 本补丁：**7ather-LX**，仓库 <https://github.com/7ather-LX/whale-girl-image-patch>。
 
 补丁通过安装器在 `server.js` 第一行加一句 `require('./whale-image-patch').install();`，

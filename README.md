@@ -5,10 +5,10 @@
 
 > [!IMPORTANT]
 > **这是补丁，不是独立软件，单独下载不能运行。**
-> 必须先安装 **鲸鲸 / Whale Girl**：<https://github.com/Banan1cee/whale_girl>
-> 当前适配：**4.2.0**。
+> 必须先安装 **鲸鲸 / Whale Girl**：<https://github.com/whalegirl12/whale_girl>
+> 当前适配：**4.3.1**。
 
-> **最新版：v1.2.5** · [Release](https://github.com/7ather-LX/whale-girl-image-patch/releases/tag/v1.2.5)
+> **最新版：v1.2.6** · [Release](https://github.com/7ather-LX/whale-girl-image-patch/releases/tag/v1.2.6)
 
 > 视频介绍（B站）：<https://www.bilibili.com/video/BV18QWi62E4r/>
 > 聊天互通补丁视频：<https://www.bilibili.com/video/BV1bhWv6GEU2/>
@@ -32,7 +32,7 @@
 
 ## 基础软件下载与安装（必读）
 
-1. 打开鲸鲸 Release 下载页：<https://github.com/Banan1cee/whale_girl/releases/latest>
+1. 打开鲸鲸 Release 下载页：<https://github.com/whalegirl12/whale_girl/releases/latest>
 2. 下载 Windows 安装包，安装到例如 `D:\WhaleGirl`，并记住目录；
 3. 打开启动器：配置模型、登录微信、确认桥接在线；
 4. 再安装本补丁。
@@ -126,7 +126,7 @@ powershell -ExecutionPolicy Bypass -File .\install.ps1 -AppRoot "D:\WhaleGirl"
 
 ## 兼容性
 
-- 适配鲸鲸 **4.2.0**（多文件启动器，带「补丁 / 图片 / 生理」栏；Defender 扫描通过）。
+- 适配鲸鲸 **4.3.1**（多文件启动器，带「补丁 / 图片 / 生理」栏；Defender 扫描通过）。
 - 基础软件更新后，重新运行 `install.cmd`。
 - 旧版 4.0.8.2 不保证可用；如果只要服务端功能，用 `-SkipLauncher` 并手动打开管理页。
 
@@ -145,7 +145,7 @@ powershell -ExecutionPolicy Bypass -File .\install.ps1 -AppRoot "D:\WhaleGirl"
 
 ## 作者与许可
 
-- 基础软件：**鲸鲸 / Whale Girl**，作者 **Banan1ce_up**（GitHub [@Banan1cee](https://github.com/Banan1cee)），<https://github.com/Banan1cee/whale_girl>。
+- 基础软件：**鲸鲸 / Whale Girl**，作者 **Banan1ce_up**（GitHub [@Banan1cee](https://github.com/Banan1cee)），<https://github.com/whalegirl12/whale_girl>。
 - 本补丁：**7ather-LX**，<https://github.com/7ather-LX/whale-girl-image-patch>。
 - 遵循 **AGPL-3.0-only**；分发或通过网络提供修改版时，请保留 `LICENSE`、`NOTICE.md` 并提供完整对应源码。
 

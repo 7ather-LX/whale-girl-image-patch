@@ -11,7 +11,7 @@
 
 ## 安装 / 更新
 
-1. 先装鲸鲸 **4.1.2**：<https://github.com/Banan1cee/whale_girl/releases/latest>
+1. 先装鲸鲸 **4.1.2**：<https://github.com/whalegirl12/whale_girl/releases/latest>
 2. 下载本 Release 的 ZIP，解压，双击 `install.cmd`；
 3. 完全退出启动器（托盘右键退出），重新打开；
 4. 点「启动」→ 左侧「图片」。
