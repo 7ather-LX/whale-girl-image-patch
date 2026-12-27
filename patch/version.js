@@ -2,6 +2,6 @@
 
 module.exports = {
   name: 'whale-image-patch',
-  version: '1.2.6',
-  base: '4.3.1',
+  version: '1.2.7',
+  base: '4.6.4',
 };
